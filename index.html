@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Happy Birthday Tanaya</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas id="confetti"></canvas>
+
+<!-- 🎵 Background Music -->
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="scene">
+
+  <div class="header">
+    <h1 class="title">Happy Birthday Tanaya 🎉</h1>
+    <p class="subtitle">This is not just a page, it’s a feeling.</p>
+  </div>
+
+  <div class="decor">
+
+    <div class="balloons">
+      <div class="balloon b1"></div>
+      <div class="balloon b2"></div>
+      <div class="balloon b3"></div>
+      <div class="balloon b4"></div>
+      <div class="balloon b5"></div>
+    </div>
+
+    <div class="cake" id="cake">
+      <div class="layer"></div>
+      <div class="layer layer2"></div>
+      <div class="candle" id="candle">
+        <div class="flame" id="flame"></div>
+      </div>
+      <p class="hint">💨 Blow the candle or tap it</p>
+    </div>
+
+    <div class="message">
+      <h2>To Tanaya 💜</h2>
+      <p id="typedText"></p>
+      <p class="small">— From someone who’s really grateful to have you 💖</p>
+    </div>
+
+  </div>
+
+  <button id="celebrateBtn" class="btn">
+    🎁 Click here for surprise
+  </button>
+
+  <div class="poppers"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

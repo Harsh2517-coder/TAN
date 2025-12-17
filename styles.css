@@ -1,0 +1,130 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+
+body{
+  font-family:'Poppins',system-ui;
+  background: radial-gradient(circle at 10% 10%, #fff7f1 0%, #ffe3f1 20%, #f7f0ff 50%, #c9f0ff 100%);
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+
+canvas{position:fixed;inset:0;pointer-events:none}
+
+.scene{
+  width:100%;
+  max-width:1000px;
+  background:rgba(255,255,255,0.7);
+  border-radius:22px;
+  padding:32px;
+  box-shadow:0 12px 40px rgba(0,0,0,0.15);
+}
+
+.header{text-align:center;margin-bottom:20px}
+
+.title{font-size:42px;color:#3b2d6b}
+.subtitle{color:#5b566a;margin-top:6px}
+
+.decor{
+  display:flex;
+  gap:28px;
+  align-items:center;
+  justify-content:space-between;
+}
+
+/* Balloons */
+.balloons{width:30%;min-width:220px;height:240px;position:relative}
+.balloon{width:80px;height:110px;border-radius:60% 60% 60% 60% / 70% 70% 30% 30%;position:absolute;bottom:0}
+.b1{background:#ff5d7a;left:10%}
+.b2{background:#ffb86b;left:30%}
+.b3{background:#8bd3ff;left:50%}
+.b4{background:#b39cff;left:70%}
+.b5{background:#7de28b;left:85%}
+
+/* Cake */
+.cake{
+  flex:1;
+  max-width:420px;
+  text-align:center;
+  position:relative;
+}
+
+.layer{
+  width:260px;
+  height:70px;
+  background:linear-gradient(#ffe6ec,#ffc2d1);
+  border-radius:18px;
+  margin:6px auto;
+}
+
+.layer2{
+  width:220px;
+  height:60px;
+  background:linear-gradient(#ffd1e1,#ff9fbf);
+}
+
+.candle{
+  width:14px;
+  height:52px;
+  background:repeating-linear-gradient(45deg,#ffd166,#ffd166 6px,#ff9f1c 6px,#ff9f1c 12px);
+  border-radius:6px;
+  position:absolute;
+  top:-40px;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+.flame{
+  width:16px;
+  height:22px;
+  background:radial-gradient(circle at 50% 30%,#fff8c4,#ffb703,#fb8500);
+  border-radius:50%;
+  position:absolute;
+  top:-18px;
+  left:50%;
+  transform:translateX(-50%);
+  animation:flicker .15s infinite alternate;
+}
+
+@keyframes flicker{
+  from{transform:translateX(-50%) scale(1)}
+  to{transform:translateX(-50%) scale(1.15)}
+}
+
+.hint{font-size:13px;opacity:.7;margin-top:6px}
+
+/* Message */
+.message{
+  max-width:420px;
+  background:rgba(255,255,255,.7);
+  padding:18px;
+  border-radius:14px;
+}
+
+.message h2{color:#3b2d6b;margin-bottom:8px}
+
+.message p{line-height:1.6;color:#4b3f57}
+
+.small{margin-top:12px;font-size:13px;opacity:.85}
+
+/* Button */
+.btn{
+  margin:26px auto 0;
+  display:block;
+  padding:14px 26px;
+  background:#6a4fbf;
+  color:#fff;
+  border:none;
+  border-radius:14px;
+  font-size:16px;
+  cursor:pointer;
+  box-shadow:0 10px 22px rgba(106,79,191,.3);
+}
+
+/* Mobile */
+@media(max-width:860px){
+  .decor{flex-direction:column}
+  .balloons{height:140px}
+}
